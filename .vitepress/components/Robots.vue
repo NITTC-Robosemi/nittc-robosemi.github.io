@@ -504,6 +504,20 @@ const robots: Robot[] = [
     createdAt: 2025,
   },
   {
+    name: "正剋",
+    image: "/assets/robots/2026-a-seikoku.jpg",
+    description: "2026NHKロボコン Aチーム",
+    result: "地区大会アイデア賞受賞/全国大会1回戦突破",
+    createdAt: 2026,
+  },
+  {
+    name: "京鴎",
+    image: "/assets/robots/2026-b-keio.jpg",
+    description: "2026NHKロボコン Bチーム",
+    result: "地区大会特別賞受賞",
+    createdAt: 2026,
+  },
+  {
     name: "守鴨",
     image: "/assets/robots/2026-kou-a-syugamo.jpg",
     description: "2026交流ロボコン Aチーム",
